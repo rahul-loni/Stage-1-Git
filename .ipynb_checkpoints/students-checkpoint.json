@@ -1,0 +1,42 @@
+[
+    {
+        "ID": 1,
+        "Name": "Alice",
+        "Age": 21,
+        "Marks": 85,
+        "Email": "alice@example.com",
+        "City": "New York"
+    },
+    {
+        "ID": 2,
+        "Name": "Bob",
+        "Age": 22,
+        "Marks": 90,
+        "Email": "bob@example.com",
+        "City": "Los Angeles"
+    },
+    {
+        "ID": 3,
+        "Name": "Charlie",
+        "Age": 20,
+        "Marks": 78,
+        "Email": "charlie@example.com",
+        "City": "Chicago"
+    },
+    {
+        "ID": 4,
+        "Name": "David",
+        "Age": 23,
+        "Marks": 88,
+        "Email": "david@example.com",
+        "City": "Houston"
+    },
+    {
+        "ID": 5,
+        "Name": "Eva",
+        "Age": 21,
+        "Marks": 92,
+        "Email": "eva@example.com",
+        "City": "Miami"
+    }
+]
